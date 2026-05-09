@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+**/.vs/
+**/.git/
+**/.idea/
+**/node_modules/
+
+# user-specific
+**/*.user
+**/*.suo
+
+# docker
+Dockerfile

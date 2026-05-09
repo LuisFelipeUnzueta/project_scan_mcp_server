@@ -1,0 +1,48 @@
+# .NET build outputs
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.suo
+*.VC.db
+*.VC.VC.opendb
+
+# Visual Studio Code
+.vscode/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# DotCover / coverage / test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+coverage.*
+
+# NuGet
+*.nupkg
+# Uncomment if you don't want to commit packages folder
+# packages/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local-only configuration / secrets (keep shared configs committed)
+appsettings.*.Local.json
+appsettings.Local.json
+*.secrets.json
+
+# Publish outputs
+publish/
